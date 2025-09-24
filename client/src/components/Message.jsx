@@ -1,22 +1,3 @@
-// export default function Message({ msg }) {
-//   return (
-//     <div className={`my-2 ${msg.sender === "user" ? "text-right" : "text-left"}`}>
-//       {msg.sender === "user" ? (
-//         <div>
-//           <p className="bg-blue-500 text-white p-2 rounded-lg inline-block">
-//             {msg.text}
-//           </p>
-//         </div>
-//       ) : (
-//         <div>
-//           <p className="bg-green-500 text-white p-2 rounded-lg inline-block">
-//             {msg.text}
-//           </p>
-//         </div>
-//       )}
-//     </div>
-//   );
-// }
 
 import { useState, useRef, useEffect } from 'react';
 import { 
@@ -152,7 +133,7 @@ export default function Message({ msg, onEdit, onFeedback }) {
             <span className={`text-sm font-medium ${
               isUser ? 'text-blue-600' : 'text-green-600'
             }`}>
-              {isUser ? 'You' : 'Gemini AI'}
+              {isUser ? 'You' : 'Askly'}
             </span>
             <span className="text-xs text-gray-500">
               {formatTimestamp(msg.timestamp)}
